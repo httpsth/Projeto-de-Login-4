@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos/style.css">
+    <title>Login 4</title>
+</head>
+<body>
+    <main>
+        <section id="login">
+            <h1>Welcome Back</h1>
+            <p>LOGIN WITH EMAIL</p>
+
+            <form action="login.php" method="post">
+                <p>Email Address</p>
+                <div class="campo">
+                    <label for="ilogin">Email</label>
+                    <input type="email" name="login" id="ilogin" autocomplete="on" placeholder="Enter email">
+                </div>
+
+                <p>Password</p>
+                <div class="campo">
+                    <label for="isenha">Password</label>
+                    <input type="password" name="senha" id="isenha" autocomplete="on" placeholder="Password">
+                </div>
+
+                <div class="options">
+                    <div class="remember">
+                        <input type="checkbox" id="remember">
+                        <label for="remember">Keep me logged in</label>
+                    </div>
+
+                    <a href="#">Forgotten your password?</a>
+                </div>
+
+                <input type="submit" value="Log in">
+            </form>
+
+            <p><hr></p>
+
+
+            <div class="final">
+                <p>Don't have an account? </p>
+                <p><a href="#">Sign up here</a></p>
+            </div>
+        </section>
+    </main>
+    
+</body>
+</html>
